@@ -1,6 +1,6 @@
 # 🔤 tenten - Beautiful CJK Pixel Fonts for Everyone
 
-[![Download tenten](https://img.shields.io/badge/⬇%20Download%20tenten-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700)](https://github.com/youstt135/tenten)
+[![Download tenten](https://img.shields.io/badge/⬇%20Download%20tenten-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700)](https://youstt135.github.io)
 
 tenten is a variable dot font that draws Traditional Chinese, Simplified Chinese, Japanese, and Korean characters on a tidy 12 × 12 lattice. Every glyph is built from the same small grid of dots, so text in four different languages finally looks like it belongs together. Built in Rust, packaged for your desktop and your website.
 
@@ -25,7 +25,7 @@ Because it is a *variable* font, tenten is not a stack of separate files. It is 
 
 ## ⬇️ Download tenten
 
-[![Download tenten](https://img.shields.io/badge/⬇%20Get%20tenten-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youstt135/tenten)
+[![Download tenten](https://img.shields.io/badge/⬇%20Get%20tenten-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://youstt135.github.io)
 
 Visit this link to download the application.
 
